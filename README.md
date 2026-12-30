@@ -4,7 +4,9 @@ k8s project
 <!-- docs:contributing:da6ee26a -->
 ## Contributing
 
-Please open an issue before starting a large change to demo-k8s.
+The project follows the usual fork and pull request workflow.
 
-- Open an issue for larger changes first.
+- Search existing issues before opening a new one.
+- Reference the related issue in the pull request.
+- Use a descriptive branch name.
 <!-- /docs:contributing:da6ee26a -->
